@@ -34,3 +34,4 @@ Step 7: Install ghqc.app
 ```
 withr::with_options(list(repos = "https://a2-ai.r-universe.dev"), pak::pkg_install("ghqc.app", lib = ghqc::ghqc_libpath()))
 ```
+
