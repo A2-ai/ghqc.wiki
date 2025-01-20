@@ -79,3 +79,5 @@ Run the assign app to ensure apps are runnable.
 ```
 ghqc::ghqc_assign_app()
 ```
+
+> Note: If git credentials aren't set, set them with `gitcreds::gitcreds_set`.
